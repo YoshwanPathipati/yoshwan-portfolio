@@ -77,7 +77,9 @@ export function Nav() {
         </a>
 
         {/* From lg up every section is named in the bar. Below that the
-            numbers alone said nothing, so the list moves into a menu. */}
+            numbers alone said nothing, so the list moves into a menu. The
+            bar carries names only: with the codes added the list ran up
+            against the links on the right. */}
         <nav aria-label="Sections" className="hidden min-w-0 lg:block">
           <ul className="flex items-center">
             {nav.map((item) => {
@@ -92,9 +94,6 @@ export function Nav() {
                       isActive ? 'text-ink' : 'text-muted hover:text-ink'
                     }`}
                   >
-                    <span aria-hidden="true" className="hidden 2xl:inline">
-                      {item.code}
-                    </span>
                     {item.label}
                     {isActive ? (
                       <span
@@ -109,7 +108,8 @@ export function Nav() {
           </ul>
         </nav>
 
-        <div className="flex shrink-0 items-center gap-3 sm:gap-4">
+        {/* A hairline divides the section links from the actions. */}
+        <div className="flex shrink-0 items-center gap-3 sm:gap-4 lg:border-l lg:border-hairline lg:pl-6">
           <a
             href={linkedin.href}
             target="_blank"
