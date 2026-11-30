@@ -108,8 +108,7 @@ export function Nav() {
           </ul>
         </nav>
 
-        {/* A hairline divides the section links from the actions. */}
-        <div className="flex shrink-0 items-center gap-3 sm:gap-4 lg:border-l lg:border-hairline lg:pl-6">
+        <div className="flex shrink-0 items-center gap-4 sm:gap-5">
           <a
             href={linkedin.href}
             target="_blank"
