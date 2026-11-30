@@ -34,15 +34,16 @@ export function ThemeToggle() {
       onClick={toggle}
       aria-pressed={dark}
       title={dark ? 'Switch to light theme' : 'Switch to dark theme'}
-      className="inline-flex items-center justify-center border border-hairline p-[0.3125rem] text-muted transition-colors hover:border-accent hover:text-ink"
+      className="t-stamp inline-flex items-center gap-2 border border-hairline px-2.5 py-1.5 text-muted transition-colors hover:border-accent hover:text-ink"
     >
-      {/* Icon only: the half-filled disc reads as a theme switch, and the old
-          "Night ops" label asked visitors to decode it. */}
-      <svg viewBox="0 0 12 12" className="h-3.5 w-3.5" aria-hidden="true">
+      <svg viewBox="0 0 12 12" className="h-3 w-3" aria-hidden="true">
         <circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" strokeWidth="1" />
         <path d="M6 1a5 5 0 0 0 0 10Z" fill="currentColor" />
       </svg>
-      <span className="sr-only">Dark theme</span>
+      <span aria-hidden="true" className="hidden xl:inline">
+        Night ops
+      </span>
+      <span className="sr-only">Night ops theme</span>
     </button>
   );
 }
