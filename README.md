@@ -1,5 +1,10 @@
 # Yoshwan Pathipati: portfolio
 
+[![CI](https://github.com/YoshwanPathipati/yoshwan-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/YoshwanPathipati/yoshwan-portfolio/actions/workflows/ci.yml)
+![Next.js 16](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
+![TypeScript strict](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
+![Lighthouse 100](https://img.shields.io/badge/Lighthouse%20(desktop)-100%2F100%2F100%2F100-16A34A?logo=lighthouse&logoColor=white)
+
 **Live at [yoshwanpathipati.com](https://yoshwanpathipati.com)**
 
 [![Portfolio preview](public/og.png)](https://yoshwanpathipati.com)
@@ -62,6 +67,8 @@ Then open <http://localhost:3000>.
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run lint` | ESLint |
 | `npm run assets` | Regenerates `og.png` and the favicon set |
+
+CI (GitHub Actions) runs lint, the static build and the typecheck on every push and pull request.
 
 ## Performance and accessibility
 
