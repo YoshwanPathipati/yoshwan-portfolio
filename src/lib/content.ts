@@ -349,7 +349,6 @@ export const credentials = {
       href: 'https://www.credly.com/badges/7534fd0b-e184-4361-9836-e2d27c96adf2',
       hrefLabel: 'Verify',
     },
-    { name: 'CompTIA Security+', meta: 'In progress' },
     { name: 'NIST Risk Management Framework (RMF)', meta: '' },
   ],
   education: {
